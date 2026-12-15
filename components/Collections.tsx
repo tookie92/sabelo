@@ -12,10 +12,10 @@ export function Collections() {
   ];
 
   return (
-    <section className="py-24 bg-black">
+    <section className="py-24 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-light tracking-tight text-white mb-4">
+          <h2 className="text-4xl sm:text-5xl font-light tracking-tight text-black mb-4">
             Nos Collections
           </h2>
           <p className="text-gray-400 font-light max-w-2xl mx-auto">
@@ -35,10 +35,10 @@ export function Collections() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
               <div className="absolute bottom-8 left-8 right-8 text-center">
-                <h3 className="text-2xl sm:text-3xl font-light text-white mb-2">
+                <h3 className="text-2xl sm:text-3xl font-light text-black mb-2">
                   {collection.name}
                 </h3>
-                <span className="inline-block px-6 py-2 text-sm font-light text-white border border-white/30 hover:bg-white/10 transition-colors">
+                <span className="inline-block px-6 py-2 text-sm font-light text-black border border-black/30 hover:bg-black/10 transition-colors">
                   Voir la collection
                 </span>
               </div>

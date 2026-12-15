@@ -12,12 +12,13 @@ export function CollectionDetail({ collection }: { collection: Collection }) {
     <>
       <CollectionHero
         title={collection.name}
-        image={collection.cover}
+        image={collection.heroImage ?? collection.cover}
+        video={collection.heroVideo}
+        description={collection.description}
         alt={`${collection.name} campaign`}
         label={collection.name}
         position="50% 25%"
         compact
-        tagline={collection.tagline}
         meta={`${String(collection.looks.length).padStart(2, "0")} pieces`}
         scrollTo="looks"
       />
@@ -26,7 +27,7 @@ export function CollectionDetail({ collection }: { collection: Collection }) {
       {next && (
         <section
           aria-label="Next collection"
-          className="border-t border-white/15"
+          className="border-t border-black/15"
         >
           <Link
             href={`/collection/${next.slug}`}
@@ -45,14 +46,14 @@ export function CollectionDetail({ collection }: { collection: Collection }) {
               className="absolute inset-0 bg-gradient-to-r from-[#0a0a0a]/85 via-[#0a0a0a]/30 to-transparent"
             />
             <div className="relative">
-              <p className="text-xs font-medium uppercase tracking-[0.06em] text-white/70">
+              <p className="text-xs font-medium uppercase tracking-[0.06em] text-black/70">
                 Next chapter ({next.index})
               </p>
               <p className="home-display mt-3 text-[clamp(2.5rem,8vw,7rem)]">
                 {next.name}
               </p>
             </div>
-            <span className="relative flex size-12 shrink-0 items-center justify-center rounded-full border border-white/50 transition-colors duration-300 group-hover:bg-white group-hover:text-[#0a0a0a]">
+            <span className="relative flex size-12 shrink-0 items-center justify-center rounded-full border border-black/50 transition-colors duration-300 group-hover:bg-black/80 group-hover:text-white">
               <ArrowUpRight className="size-5" strokeWidth={1.5} />
             </span>
           </Link>

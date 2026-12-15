@@ -1,3 +1,5 @@
+import { getCollections as getPrismicCollections } from "./prismic-collections";
+
 export interface Look {
   id: string;
   name: string;
@@ -14,10 +16,37 @@ export interface Collection {
   tagline: string;
   description: string;
   cover: string;
+  /** Optional hero image overriding `cover` on the collection page. */
+  heroImage?: string;
+  /** Optional hero video (web MP4) shown instead of the cover image. */
+  heroVideo?: string;
   looks: Look[];
 }
 
-const BLOB = "https://23mfznma7f9w4umg.public.blob.vercel-storage.com";
+const usePrismic = process.env.LIB_COLLECTIONS_FALLBACK !== "static";
+
+export async function getCollections(): Promise<Collection[]> {
+  if (!usePrismic) return COLLECTIONS;
+  const docs = await getPrismicCollections();
+  if (docs.length === 0) return COLLECTIONS;
+  return docs.map((c) => ({
+    slug: c.slug,
+    name: c.name,
+    index: c.index,
+    tagline: c.tagline,
+    description: c.description,
+    cover: c.cover,
+    ...(c.heroImage ? { heroImage: c.heroImage } : {}),
+    ...(c.heroVideo ? { heroVideo: c.heroVideo } : {}),
+    looks: c.looks,
+  }));
+}
+
+export async function getCollection(slug: string): Promise<Collection | null> {
+  if (!usePrismic) return COLLECTIONS.find((c) => c.slug === slug) ?? null;
+  const collections = await getCollections();
+  return collections.find((c) => c.slug === slug) ?? null;
+}
 
 export const COLLECTIONS: Collection[] = [
   {
@@ -26,51 +55,38 @@ export const COLLECTIONS: Collection[] = [
     index: "01",
     tagline: "Unbothered. Unfiltered. Unmissable.",
     description:
-      "Light, loud and made to move. Be Free is the chapter for entrances without permission.",
-    cover: `${BLOB}/1790480015053-7un1xg8dgcw-0.jpg`,
+      "This collection draws inspiration from the movement and energy of the Ndebele Ingoma dance. Its colour palette and symbolism communicate passion and spiritual resonance, while playful proportions and silhouettes remain rooted in contemporary streetwear. The ancient beading technique is an integral element to the collection, serving as a suggestion of leaning into the slow sustainable approaches of the past.",
+    cover: `/sabelo/IMG_6092.jpg`,
+    heroImage: `/sabelo/be_free.png`,
     looks: [
       {
         id: "tracy-set",
         name: "TRACY SET",
         priceLabel: "$102.00",
-        images: [
-          `${BLOB}/1794107589098-9csvy38aifc-0.jpeg`,
-          `${BLOB}/1794107589099-7q6y560h91r-1.jpeg`,
-        ],
+        images: [`/sabelo/005DDDE7-7AA5-434E-A24D-DB27233A3E04.jpg`,`/sabelo/IMG_5633.JPEG` ],
       },
       {
         id: "crown",
         name: "CROWN",
         priceLabel: "$35.00",
-        images: [
-          `${BLOB}/1792043452652-e7xmn8ue3pn-0.jpeg`,
-          `${BLOB}/1792474991567-8hnwtw96fge-0.jpeg`,
-        ],
+        images: [`/sabelo/2930F5EE-1D40-48C0-85BC-02FDFE13F988.jpg`, `/sabelo/IMG_5625.JPG`],
       },
       {
         id: "careless-club-set",
         name: "CARELESS CLUB SET",
         priceLabel: "From $138.00",
-        images: [
-          `${BLOB}/1791550128933-1w8s974f6bb-0.jpeg`,
-          `${BLOB}/1791550128934-m3esba9fes-1.jpeg`,
-        ],
+        images: [`/sabelo/012183B9-3BC5-4EA1-B9F4-9BFCBA534553.jpg`, ],
       },
-      {
-        id: "yuki-slash-1-club-set",
-        name: "YUKI SLASH 1 CLUB SET",
-        priceLabel: "$144.00",
-        images: [`${BLOB}/1791550663968-c3d60t7c7rw-0.jpeg`],
-      },
+     
       {
         id: "iris-belle",
         name: "IRIS BELLE",
-        images: [`${BLOB}/1790403496829-lqk3qfp49mn-1.jpeg`],
+        images: [`/sabelo/13021075-A7FD-4F1F-833D-D5E5EAAB839F.jpg`],
       },
       {
         id: "miranda-set",
         name: "MIRANDA SET",
-        images: [`${BLOB}/1790413269480-r3tgajl472q-0.jpeg`],
+        images: [`/sabelo/C5C82FC6-10AB-4C6A-A226-F22B58411F17.jpg`],
       },
     ],
   },
@@ -80,64 +96,54 @@ export const COLLECTIONS: Collection[] = [
     index: "02",
     tagline: "Soft glow, open doors, golden hour.",
     description:
-      "Texture, shimmer and a little theatre. Warm Portals gathers the pieces that glow from the inside.",
-    cover: `${BLOB}/1791265570992-8fo7iatkrux-0.jpg`,
+      "This collection explores natural hand dying techniques , hand beading & screen, printing in order to create an upcycled street-wear collection, centered around, the affirmation to be kind to oneself “kind To me”",
+    cover: `/sabelo/IMG_5607.jpg`,
+    heroVideo: `/sabelo/warmvideo.mp4`,
     looks: [
-      {
-        id: "slash-yuki-2-club-set",
-        name: "SLASH YUKI 2 CLUB SET",
-        priceLabel: "$143.00",
-        images: [`${BLOB}/1791437491540-fstoldi4upq-0.jpg`],
+       {
+        id: "yuki-slash-1-club-set",
+        name: "YUKI SLASH 1 CLUB SET",
+        priceLabel: "$144.00",
+        images: [`/sabelo/184936B2-2C95-4D1E-85BC-517DF8EDB307.jpg`, `/sabelo/IMG_9661.jpg`],
+      },
+       {
+        id: "glinda-long-skirt-train",
+        name: "GLINDA'S LONG SKIRT TRAIN",
+        soldOut: true,
+        images: [`/sabelo/2023_10_22_18_04_IMG_1941.JPG`],
       },
       {
         id: "dongfest",
         name: "DONGFEST",
         priceLabel: "From $200.00",
-        images: [`${BLOB}/1791266126699-844dtq8jvqc-0.jpg`],
+        images: [`/sabelo/2023_10_22_17_03_IMG_1911.JPEG`],
       },
       {
         id: "careless-blossom-set",
         name: "CARELESS BLOSSOM SET",
         priceLabel: "From $219.00",
-        images: [`${BLOB}/1791265570992-8fo7iatkrux-0.jpg`],
-      },
-      {
-        id: "stunning-pink-set",
-        name: "STUNNING PINK SET",
-        priceLabel: "From $83.00",
-        images: [
-          `${BLOB}/1791510267299-deiejtw68o-0.jpeg`,
-          `${BLOB}/1791510272915-2bpz0fgocgx-0.jpeg`,
-        ],
-      },
-      {
-        id: "glinda-set",
-        name: "GLINDA SET",
-        priceLabel: "From $131.00",
-        images: [`${BLOB}/1790412881690-0or8movn84r-0.jpeg`],
-      },
-      {
-        id: "glinda-top",
-        name: "GLINDA TOP",
-        soldOut: true,
-        images: [`${BLOB}/1790412763026-4uugwm0c2jf-0.jpeg`],
+        images: [`/sabelo/2023_10_22_17_06_IMG_1937.JPG`],
       },
       {
         id: "glinda-skirt",
         name: "GLINDA SKIRT",
         soldOut: true,
-        images: [`${BLOB}/1789574063469-n6l2zdnf7mc-9.webp`],
+        images: [`/sabelo/2023_10_22_17_15_IMG_1927.JPEG`],
       },
+    
       {
-        id: "glinda-long-skirt-train",
-        name: "GLINDA'S LONG SKIRT TRAIN",
-        soldOut: true,
-        images: [`${BLOB}/1790226611335-yvpnrcz7vvq-0.webp`],
+        id: "stunning-pink-set",
+        name: "STUNNING PINK SET",
+        priceLabel: "From $83.00",
+        images: [`/sabelo/2023_10_22_17_07_IMG_1935.JPG`],
+      },
+      
+     {
+        id: "glinda-set",
+        name: "GLINDA SET",
+        priceLabel: "From $131.00",
+        images: [`/sabelo/2023_10_22_16_59_IMG_1914.JPEG`],
       },
     ],
   },
 ];
-
-export function getCollection(slug: string) {
-  return COLLECTIONS.find((c) => c.slug === slug);
-}

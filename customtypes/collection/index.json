@@ -1,0 +1,17 @@
+{
+  "format": "custom",
+  "id": "collection",
+  "json": {
+    "Main": {
+      "uid": {
+        "config": {
+          "label": "UID"
+        },
+        "type": "UID"
+      }
+    }
+  },
+  "label": "Collection",
+  "repeatable": true,
+  "status": true
+}

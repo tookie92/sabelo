@@ -20,7 +20,7 @@ export function NewsletterForm() {
       <label htmlFor="newsletter-email" className="sr-only">
         Email address
       </label>
-      <div className="flex items-center border-b border-white/60 transition-colors focus-within:border-white">
+      <div className="flex items-center border-b border-black/60 transition-colors focus-within:border-black">
         <input
           id="newsletter-email"
           name="email"
@@ -33,12 +33,12 @@ export function NewsletterForm() {
             if (status === "done") setStatus("idle");
           }}
           placeholder="Your email"
-          className="min-h-14 w-full min-w-0 bg-transparent text-lg text-white outline-none placeholder:text-white/45"
+          className="min-h-14 w-full min-w-0 bg-transparent text-lg text-black outline-none placeholder:text-black/45"
         />
         <button
           type="submit"
           aria-label="Subscribe to the newsletter"
-          className="mb-2 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f5f5f5] text-[#0a0a0a] transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="mb-2 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#0a0a0a] text-white transition-colors hover:bg-black/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
         >
           <ArrowRight className="size-5" strokeWidth={1.8} />
         </button>
@@ -46,7 +46,7 @@ export function NewsletterForm() {
 
       <p
         aria-live="polite"
-        className="mt-3 flex min-h-5 items-center gap-2 text-[13px] text-white/70"
+        className="mt-3 flex min-h-5 items-center gap-2 text-[13px] text-black/70"
       >
         {status === "done" ? (
           <>

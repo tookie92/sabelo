@@ -19,7 +19,7 @@ export function Newsletter() {
   return (
     <section className="py-24 bg-gray-950 border-y border-gray-800">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="text-3xl sm:text-4xl font-light tracking-tight text-white mb-4">
+        <h2 className="text-3xl sm:text-4xl font-light tracking-tight text-black mb-4">
           Rejoignez le cercle
         </h2>
         <p className="text-gray-400 font-light mb-8 max-w-lg mx-auto">
@@ -32,7 +32,7 @@ export function Newsletter() {
             placeholder="Votre email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="flex-1 bg-gray-900 border-gray-700 text-white placeholder-gray-500 focus:border-white"
+            className="flex-1 bg-gray-900 border-gray-700 text-black placeholder-gray-500 focus:border-black"
             disabled={status !== "idle"}
             required
             aria-label="Email"

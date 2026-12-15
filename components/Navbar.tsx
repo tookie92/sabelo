@@ -6,7 +6,6 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import {
   Search,
-  Globe,
   User,
   ShoppingBag,
   Menu,
@@ -84,7 +83,7 @@ export function Navbar() {
 
   return (
     <header
-      className={`top-0 z-50 transition-transform duration-300 ease-out text-[#f5f5f5] fixed inset-x-0 home-header ${
+      className={`top-0 z-50 transition-transform duration-300 ease-out text-[#0a0a0a] fixed inset-x-0 home-header ${
         searchOpen ? "is-open" : ""
       }`}
     >
@@ -103,7 +102,7 @@ export function Navbar() {
                 width={40}
                 height={40}
                 priority
-                className="h-9 w-auto object-contain invert brightness-200"
+                className="h-9 w-auto object-contain "
               />
             </span>
           </Link>
@@ -115,7 +114,7 @@ export function Navbar() {
           >
             <Link
               href="/"
-              className="nav-link text-sm transition-colors duration-300 text-white/80 hover:text-white"
+              className="nav-link text-sm transition-colors duration-300 text-black/80 hover:text-black"
             >
               Home
             </Link>
@@ -124,7 +123,7 @@ export function Navbar() {
               <span className="nav-cat nav-cat--group">
                 <Link
                   href="/collection"
-                  className="nav-link text-sm transition-colors duration-300 text-white/80 hover:text-white"
+                  className="nav-link text-sm transition-colors duration-300 text-black/80 hover:text-black"
                 >
                   Collection
                 </Link>
@@ -134,7 +133,7 @@ export function Navbar() {
                       <Link
                         key={collection.slug}
                         href={`/collection/${collection.slug}`}
-                        className="nav-cat__row hover:text-white/70"
+                        className="nav-cat__row hover:text-black/70"
                         style={{ "--i": idx } as React.CSSProperties}
                       >
                         <em>{collection.index}</em>
@@ -159,54 +158,20 @@ export function Navbar() {
           {/* Right Action Icons */}
           <div className="flex items-center gap-1 sm:gap-2 ml-auto">
             {/* Search Toggle */}
-            <Button
+            {/* <Button
               type="button"
               variant="ghost"
               size="icon"
               aria-label="Search"
               aria-expanded={searchOpen}
               onClick={() => setSearchOpen((prev) => !prev)}
-              className="w-11 h-11 rounded-full text-white/80 hover:bg-white/10 hover:text-white"
+              className="w-11 h-11 rounded-full text-black/80 hover:bg-black/10 hover:text-black"
             >
               <Search className="size-[18px]" strokeWidth={1.6} />
-            </Button>
-
-            {/* Language Selector (Desktop) */}
-            <DropdownMenu>
-              <DropdownMenuTrigger
-                render={
-                  <Button
-                    type="button"
-                    variant="ghost"
-                    size="icon"
-                    aria-label="Language"
-                    className="hidden lg:inline-flex w-11 h-11 rounded-full text-white/80 hover:bg-white/10 hover:text-white"
-                  />
-                }
-              >
-                <Globe className="size-[18px]" strokeWidth={1.6} />
-              </DropdownMenuTrigger>
-              <DropdownMenuContent
-                align="end"
-                className="min-w-36 rounded-none border border-white/20 bg-[#0a0a0a] p-1 text-white shadow-none"
-              >
-                <DropdownMenuItem
-                  onClick={() => setLanguage("EN")}
-                  className="rounded-none px-3 py-2 text-sm text-white/80 focus:bg-white/10 focus:text-white cursor-pointer"
-                >
-                  English {language === "EN" ? "✓" : ""}
-                </DropdownMenuItem>
-                <DropdownMenuItem
-                  onClick={() => setLanguage("VI")}
-                  className="rounded-none px-3 py-2 text-sm text-white/80 focus:bg-white/10 focus:text-white cursor-pointer"
-                >
-                  Tiếng Việt {language === "VI" ? "✓" : ""}
-                </DropdownMenuItem>
-              </DropdownMenuContent>
-            </DropdownMenu>
+            </Button> */}
 
             {/* Account Dropdown (Desktop) */}
-            <DropdownMenu>
+            {/* <DropdownMenu>
               <DropdownMenuTrigger
                 render={
                   <Button
@@ -214,7 +179,7 @@ export function Navbar() {
                     variant="ghost"
                     size="icon"
                     aria-label="Account"
-                    className="hidden lg:inline-flex w-11 h-11 rounded-full text-white/80 hover:bg-white/10 hover:text-white"
+                    className="hidden lg:inline-flex w-11 h-11 rounded-full text-black/80 hover:bg-black/10 hover:text-black"
                   />
                 }
               >
@@ -222,23 +187,23 @@ export function Navbar() {
               </DropdownMenuTrigger>
               <DropdownMenuContent
                 align="end"
-                className="min-w-44 rounded-none border border-white/20 bg-[#0a0a0a] p-1 text-white shadow-none"
+                className="min-w-44 rounded-none border border-black/20 bg-white p-1 text-black shadow-none"
               >
-                <DropdownMenuItem className="rounded-none px-3 py-2 text-sm text-white/80 focus:bg-white/10 focus:text-white cursor-pointer">
+                <DropdownMenuItem className="rounded-none px-3 py-2 text-sm text-black/80 focus:bg-black/10 focus:text-black cursor-pointer">
                   Sign in
                 </DropdownMenuItem>
-                <DropdownMenuItem className="rounded-none px-3 py-2 text-sm text-white/80 focus:bg-white/10 focus:text-white cursor-pointer">
+                <DropdownMenuItem className="rounded-none px-3 py-2 text-sm text-black/80 focus:bg-black/10 focus:text-black cursor-pointer">
                   Create account
                 </DropdownMenuItem>
-                <DropdownMenuSeparator className="bg-white/15" />
-                <DropdownMenuItem className="rounded-none px-3 py-2 text-sm text-white/80 focus:bg-white/10 focus:text-white cursor-pointer">
+                <DropdownMenuSeparator className="bg-black/15" />
+                <DropdownMenuItem className="rounded-none px-3 py-2 text-sm text-black/80 focus:bg-black/10 focus:text-black cursor-pointer">
                   Order tracking
                 </DropdownMenuItem>
               </DropdownMenuContent>
-            </DropdownMenu>
+            </DropdownMenu> */}
 
             {/* Cart Sheet */}
-            <Sheet open={cartOpen} onOpenChange={setCartOpen}>
+            {/* <Sheet open={cartOpen} onOpenChange={setCartOpen}>
               <SheetTrigger
                 render={
                   <Button
@@ -246,7 +211,7 @@ export function Navbar() {
                     variant="ghost"
                     size="icon"
                     aria-label="Cart"
-                    className="relative w-11 h-11 rounded-full text-white/80 hover:bg-white/10 hover:text-white"
+                    className="relative w-11 h-11 rounded-full text-black/80 hover:bg-black/10 hover:text-black"
                   />
                 }
               >
@@ -254,7 +219,7 @@ export function Navbar() {
                 {totalCount > 0 && (
                   <span
                     key={bumpKey}
-                    className="animate-cart-bump absolute top-1.5 right-1.5 flex h-4 min-w-4 items-center justify-center bg-[#f5f5f5] px-1 text-[10px] font-semibold text-[#0a0a0a] tabular-nums"
+                    className="animate-cart-bump absolute top-1.5 right-1.5 flex h-4 min-w-4 items-center justify-center bg-[#0a0a0a] px-1 text-[10px] font-semibold text-white tabular-nums"
                   >
                     {totalCount}
                   </span>
@@ -262,10 +227,10 @@ export function Navbar() {
               </SheetTrigger>
               <SheetContent
                 side="right"
-                className="w-full sm:max-w-md rounded-none border-l border-white/20 bg-[#0a0a0a] p-0 text-white"
+                className="w-full sm:max-w-md rounded-none border-l border-black/20 bg-white p-0 text-black"
               >
-                <SheetHeader className="border-b border-white/15 px-6 py-5">
-                  <SheetTitle className="text-sm font-medium uppercase tracking-wider text-white">
+                <SheetHeader className="border-b border-black/15 px-6 py-5">
+                  <SheetTitle className="text-sm font-medium uppercase tracking-wider text-black">
                     Cart ({totalCount})
                   </SheetTitle>
                 </SheetHeader>
@@ -274,25 +239,25 @@ export function Navbar() {
                   {items.length === 0 ? (
                     <div className="flex flex-1 flex-col items-center justify-center gap-4 text-center py-16">
                       <ShoppingBag
-                        className="size-8 text-white/30"
+                        className="size-8 text-black/30"
                         strokeWidth={1.2}
                       />
-                      <p className="text-sm text-white/60">
+                      <p className="text-sm text-black/60">
                         Your bag is currently empty.
                       </p>
                       <Button
                         type="button"
                         onClick={() => setCartOpen(false)}
-                        className="rounded-full bg-[#f5f5f5] px-6 py-2.5 text-sm font-semibold text-[#0a0a0a] hover:bg-white"
+                        className="rounded-full bg-[#0a0a0a] px-6 py-2.5 text-sm font-semibold text-white hover:bg-black/80"
                       >
                         Continue shopping
                       </Button>
                     </div>
                   ) : (
-                    <ul className="divide-y divide-white/15">
+                    <ul className="divide-y divide-black/15">
                       {items.map((item) => (
                         <li key={item.id} className="flex gap-4 py-4">
-                          <div className="relative h-24 w-18 shrink-0 overflow-hidden bg-[#161616]">
+                          <div className="relative h-24 w-18 shrink-0 overflow-hidden bg-[#f5f5f5]">
                             <Image
                               src={item.image}
                               alt={item.name}
@@ -304,10 +269,10 @@ export function Navbar() {
                           <div className="flex flex-1 flex-col justify-between">
                             <div className="flex items-start justify-between gap-2">
                               <div>
-                                <p className="text-xs font-medium uppercase tracking-wide text-white">
+                                <p className="text-xs font-medium uppercase tracking-wide text-black">
                                   {item.name}
                                 </p>
-                                <p className="mt-1 text-xs text-white/65 tabular-nums">
+                                <p className="mt-1 text-xs text-black/65 tabular-nums">
                                   {item.priceLabel}
                                 </p>
                               </div>
@@ -315,7 +280,7 @@ export function Navbar() {
                                 type="button"
                                 aria-label={`Remove ${item.name}`}
                                 onClick={() => removeItem(item.id)}
-                                className="p-1 text-white/50 hover:text-white transition-colors"
+                                className="p-1 text-black/50 hover:text-black transition-colors"
                               >
                                 <Trash2 className="size-4" />
                               </button>
@@ -325,7 +290,7 @@ export function Navbar() {
                                 type="button"
                                 aria-label="Decrease quantity"
                                 onClick={() => updateQuantity(item.id, -1)}
-                                className="flex h-7 w-7 items-center justify-center rounded-full border border-white/25 text-white hover:bg-white/10"
+                                className="flex h-7 w-7 items-center justify-center rounded-full border border-black/25 text-black hover:bg-black/10"
                               >
                                 <Minus className="size-3" />
                               </button>
@@ -336,7 +301,7 @@ export function Navbar() {
                                 type="button"
                                 aria-label="Increase quantity"
                                 onClick={() => updateQuantity(item.id, 1)}
-                                className="flex h-7 w-7 items-center justify-center rounded-full border border-white/25 text-white hover:bg-white/10"
+                                className="flex h-7 w-7 items-center justify-center rounded-full border border-black/25 text-black hover:bg-black/10"
                               >
                                 <Plus className="size-3" />
                               </button>
@@ -349,23 +314,23 @@ export function Navbar() {
                 </div>
 
                 {items.length > 0 && (
-                  <div className="border-t border-white/15 p-6 space-y-4">
+                  <div className="border-t border-black/15 p-6 space-y-4">
                     <div className="flex items-center justify-between text-sm">
-                      <span className="text-white/70">Subtotal</span>
+                      <span className="text-black/70">Subtotal</span>
                       <span className="font-semibold tabular-nums">
                         ${subtotal.toFixed(2)}
                       </span>
                     </div>
                     <Button
                       type="button"
-                      className="w-full h-12 rounded-full bg-[#f5f5f5] text-sm font-semibold text-[#0a0a0a] hover:bg-white"
+                      className="w-full h-12 rounded-full bg-[#0a0a0a] text-sm font-semibold text-white hover:bg-black/80"
                     >
                       Proceed to checkout
                     </Button>
                   </div>
                 )}
               </SheetContent>
-            </Sheet>
+            </Sheet> */}
 
             {/* Mobile Menu Sheet */}
             <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
@@ -376,7 +341,7 @@ export function Navbar() {
                     variant="ghost"
                     size="icon"
                     aria-label="Open menu"
-                    className="lg:hidden w-11 h-11 rounded-full text-white/80 hover:bg-white/10 hover:text-white"
+                    className="lg:hidden w-11 h-11 rounded-full text-black/80 hover:bg-black/10 hover:text-black"
                   />
                 }
               >
@@ -384,9 +349,9 @@ export function Navbar() {
               </SheetTrigger>
               <SheetContent
                 side="right"
-                className="w-full sm:max-w-sm rounded-none border-l border-white/20 bg-[#0a0a0a] p-0 text-white"
+                className="w-full sm:max-w-sm rounded-none border-l border-black/20 bg-white p-0 text-black"
               >
-                <SheetHeader className="flex-row items-center justify-between border-b border-white/15 px-6 h-[var(--header-h)]">
+                <SheetHeader className="flex-row items-center justify-between border-b border-black/15 px-6 h-[var(--header-h)]">
                   <SheetTitle className="sr-only">Navigation menu</SheetTitle>
                   <div className="flex items-center gap-2">
                     <button
@@ -395,8 +360,8 @@ export function Navbar() {
                       aria-current={language === "EN" ? "true" : undefined}
                       className={`min-w-10 min-h-10 text-xs tracking-widest uppercase ${
                         language === "EN"
-                          ? "text-white underline underline-offset-4 font-medium"
-                          : "text-white/60 hover:text-white"
+                          ? "text-black underline underline-offset-4 font-medium"
+                          : "text-black/60 hover:text-black"
                       }`}
                     >
                       EN
@@ -407,8 +372,8 @@ export function Navbar() {
                       aria-current={language === "VI" ? "true" : undefined}
                       className={`min-w-10 min-h-10 text-xs tracking-widest uppercase ${
                         language === "VI"
-                          ? "text-white underline underline-offset-4 font-medium"
-                          : "text-white/60 hover:text-white"
+                          ? "text-black underline underline-offset-4 font-medium"
+                          : "text-black/60 hover:text-black"
                       }`}
                     >
                       VI
@@ -421,14 +386,14 @@ export function Navbar() {
                   <Link
                     href="/"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="flex min-h-12 items-center px-6 text-base text-white hover:bg-white/10"
+                    className="flex min-h-12 items-center px-6 text-base text-black hover:bg-black/10"
                   >
                     Home
                   </Link>
                   <Link
                     href="/collection"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="flex min-h-12 items-center px-6 text-base font-medium text-white hover:bg-white/10"
+                    className="flex min-h-12 items-center px-6 text-base font-medium text-black hover:bg-black/10"
                   >
                     Collection
                   </Link>
@@ -437,7 +402,7 @@ export function Navbar() {
                       key={collection.slug}
                       href={`/collection/${collection.slug}`}
                       onClick={() => setMobileMenuOpen(false)}
-                      className="flex min-h-12 items-baseline gap-3 py-3 pl-10 pr-6 text-base text-white/80 hover:bg-white/10 hover:text-white"
+                      className="flex min-h-12 items-baseline gap-3 py-3 pl-10 pr-6 text-base text-black/80 hover:bg-black/10 hover:text-black"
                     >
                       <em className="text-[11px] not-italic tabular-nums opacity-50">
                         {collection.index}
@@ -452,10 +417,10 @@ export function Navbar() {
         </div>
 
         {/* Expandable Search Bar */}
-        {searchOpen && (
+        {/* {searchOpen && (
           <form
             onSubmit={handleSearchSubmit}
-            className="flex items-center gap-1 h-[var(--header-h)] border-t border-white/20"
+            className="flex items-center gap-1 h-[var(--header-h)] border-t border-black/20"
           >
             <Input
               ref={searchInputRef}
@@ -464,14 +429,14 @@ export function Navbar() {
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search the collection..."
               aria-label="Search the collection"
-              className="flex-1 h-11 rounded-none px-0 bg-transparent border-0 border-b border-white/25 text-base text-white placeholder:text-white/50 shadow-none focus-visible:ring-0 focus-visible:border-white"
+              className="flex-1 h-11 rounded-none px-0 bg-transparent border-0 border-b border-black/25 text-base text-black placeholder:text-black/50 shadow-none focus-visible:ring-0 focus-visible:border-black"
             />
             <Button
               type="submit"
               variant="ghost"
               size="icon"
               aria-label="Submit search"
-              className="w-11 h-11 rounded-full text-white/80 hover:bg-white/10 hover:text-white"
+              className="w-11 h-11 rounded-full text-black/80 hover:bg-black/10 hover:text-black"
             >
               <Search className="size-[18px]" strokeWidth={1.6} />
             </Button>
@@ -481,20 +446,20 @@ export function Navbar() {
               size="icon"
               aria-label="Close search"
               onClick={closeSearch}
-              className="w-11 h-11 rounded-full text-white/80 hover:bg-white/10 hover:text-white"
+              className="w-11 h-11 rounded-full text-black/80 hover:bg-black/10 hover:text-black"
             >
               <X className="size-[18px]" strokeWidth={1.6} />
             </Button>
           </form>
-        )}
+        )} */}
 
-        {searchOpen && searchQuery.trim() && (
+        {/* {searchOpen && searchQuery.trim() && (
           <ul
             aria-label="Search results"
-            className="max-h-[60svh] overflow-y-auto border-t border-white/15 py-2"
+            className="max-h-[60svh] overflow-y-auto border-t border-black/15 py-2"
           >
             {searchResults.length === 0 ? (
-              <li className="py-3 text-sm text-white/60">
+              <li className="py-3 text-sm text-black/60">
                 No results for &ldquo;{searchQuery.trim()}&rdquo;.
               </li>
             ) : (
@@ -503,9 +468,9 @@ export function Navbar() {
                   <Link
                     href={`/collection/${result.collection.slug}`}
                     onClick={closeSearch}
-                    className="flex items-center gap-4 py-2 transition-colors hover:bg-white/10"
+                    className="flex items-center gap-4 py-2 transition-colors hover:bg-black/10"
                   >
-                    <span className="relative h-14 w-11 shrink-0 overflow-hidden bg-[#161616]">
+                    <span className="relative h-14 w-11 shrink-0 overflow-hidden bg-[#f5f5f5]">
                       <Image
                         src={result.images[0]}
                         alt=""
@@ -517,7 +482,7 @@ export function Navbar() {
                     <span className="flex-1 text-sm font-medium uppercase tracking-wide">
                       {result.name}
                     </span>
-                    <span className="text-xs text-white/55">
+                    <span className="text-xs text-black/55">
                       {result.collection.name}
                     </span>
                   </Link>
@@ -525,7 +490,7 @@ export function Navbar() {
               ))
             )}
           </ul>
-        )}
+        )} */}
       </div>
     </header>
   );

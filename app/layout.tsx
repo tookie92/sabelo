@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
+import { PrismicPreview } from "@prismicio/next";
+import { repositoryName } from "@/prismicio";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -18,10 +20,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${montserrat.variable} dark h-full antialiased scroll-smooth`}
+      className={`${montserrat.variable} h-full antialiased scroll-smooth`}
     >
-      <body className="min-h-full bg-[#0a0a0a] text-white font-sans antialiased selection:bg-white selection:text-[#0a0a0a]">
+      <body className="min-h-full bg-white text-black font-sans antialiased selection:bg-[#0a0a0a] selection:text-white">
         {children}
+        <PrismicPreview repositoryName={repositoryName} />
       </body>
     </html>
   );

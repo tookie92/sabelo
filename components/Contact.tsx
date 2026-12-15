@@ -11,7 +11,7 @@ const MAP_URL =
   "https://www.google.com/maps/search/?api=1&query=159%2F22+Ho%C3%A0ng+V%C4%83n+Th%E1%BB%A5%2C+Ph%C6%B0%E1%BB%9Dng+Ph%C3%BA+Nhu%E1%BA%ADn%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh";
 
 const linkClass =
-  "inline-flex min-h-9 items-center text-white/80 transition-colors duration-300 hover:text-white [overflow-wrap:anywhere]";
+  "inline-flex min-h-9 items-center text-black/80 transition-colors duration-300 hover:text-black [overflow-wrap:anywhere]";
 
 const labelClass =
   "mb-4 text-xs font-medium uppercase tracking-[0.06em] text-[#e0525c]";
@@ -21,7 +21,7 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="border-t border-white/15 bg-[#0a0a0a] pt-16 pb-20 text-white sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
+      className="border-t border-black/15 bg-white pt-16 pb-20 text-black sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
     >
       <div className="mx-auto max-w-[1440px] px-[var(--gutter)]">
         <h2
@@ -37,9 +37,9 @@ export function Contact() {
           data-stagger
           className="mt-12 grid grid-cols-1 gap-x-8 gap-y-10 sm:mt-16 sm:grid-cols-2 xl:grid-cols-4"
         >
-          <div>
+          {/* <div>
             <h3 className={labelClass}>Studio</h3>
-            <address className="not-italic text-[15px] leading-relaxed text-white/80">
+            <address className="not-italic text-[15px] leading-relaxed text-black/80">
               {ADDRESS_LINES.map((line) => (
                 <span key={line} className="block">
                   {line}
@@ -54,33 +54,33 @@ export function Contact() {
             >
               Open in Maps
             </a>
-          </div>
+          </div> */}
 
           <div>
             <h3 className={labelClass}>Contact</h3>
             <ul className="text-[15px]">
               <li>
-                <a href="mailto:chudada.club2024@gmail.com" className={linkClass}>
-                  chudada.club2024@gmail.com
+                <a href="mailto:sabelozw.j@gmail.com" className={linkClass}>
+                  sabelozw.j@gmail.com
                 </a>
               </li>
               <li>
-                <a href="tel:+84334420223" className={linkClass}>
+                {/* <a href="tel:+84334420223" className={linkClass}>
                   +84 334 420 223
-                </a>
+                </a> */}
               </li>
             </ul>
           </div>
 
           <div>
             <h3 className={labelClass}>Business</h3>
-            <p className="text-[15px] leading-relaxed text-white/80">
-              HỘ KINH DOANH CHU DADA
-              <span className="block text-white/55">
-                Owner: CHU HUYỀN DIỆU
+            <p className="text-[15px] leading-relaxed text-black/80">
+              Sabelo
+              <span className="block text-black/55">
+                Owner: Jana Sabelo Mhlaba
               </span>
-              <span className="block text-white/55">
-                Reg. no. 024197007043
+              <span className="block text-black/55">
+                {/* Reg. no. 024197007043 */}
               </span>
             </p>
           </div>
@@ -90,7 +90,7 @@ export function Contact() {
             <ul className="text-[15px]">
               <li>
                 <a
-                  href="https://instagram.com"
+                  href="https://instagram.com/sabelo.official/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={linkClass}
@@ -98,7 +98,7 @@ export function Contact() {
                   Instagram
                 </a>
               </li>
-              <li>
+              {/* <li>
                 <a
                   href="https://facebook.com"
                   target="_blank"
@@ -107,7 +107,7 @@ export function Contact() {
                 >
                   Facebook
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>
@@ -115,7 +115,7 @@ export function Contact() {
         {/* Newsletter */}
         <div
           data-reveal
-          className="mt-16 grid grid-cols-1 gap-8 border-t border-white/15 pt-12 sm:mt-24 sm:pt-16 lg:grid-cols-2 lg:items-end"
+          className="mt-16 grid grid-cols-1 gap-8 border-t border-black/15 pt-12 sm:mt-24 sm:pt-16 lg:grid-cols-2 lg:items-end"
         >
           <div>
             <h3 className={labelClass}>Newsletter</h3>

@@ -138,7 +138,7 @@ export function NewArrivals() {
               </div>
 
               <div className="tile__meta mt-3 space-y-1">
-                <h3 className="text-[13px] font-semibold uppercase tracking-wide text-white leading-snug">
+                <h3 className="text-[13px] font-semibold uppercase tracking-wide text-black leading-snug">
                   {product.name}
                 </h3>
                 <p className="tile__price text-[13px]">{product.priceLabel}</p>

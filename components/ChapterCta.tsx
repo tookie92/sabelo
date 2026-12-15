@@ -11,26 +11,26 @@ export function ChapterCta() {
     <section
       id="chapter"
       aria-labelledby="chapter-heading"
-      className="relative isolate flex min-h-[34rem] items-center overflow-hidden border-t border-white/15 bg-[#0a0a0a] px-[var(--gutter)] py-24 sm:min-h-[40rem] lg:min-h-[46rem]"
+      className="relative isolate flex min-h-[34rem] items-center overflow-hidden border-t border-black/15 bg-white px-[var(--gutter)] py-24 sm:min-h-[40rem] lg:min-h-[46rem]"
     >
       <Image
-        src={latest.cover}
+        src={'/sabelo/_CZY8204.jpeg'}
         alt=""
         fill
         quality={80}
         sizes="100vw"
-        className="-z-10 object-cover object-[50%_25%] opacity-30"
+        className="-z-10 object-cover object-[40%_50%] opacity-90"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/50 to-[#0a0a0a]/80"
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-[#f9f9f9]/20 via-[#f9f9f9]/5 to-[#f9f9f9]/10"
       />
 
-      <div className="mx-auto w-full max-w-[1440px]">
+      <div className="mx-auto text-white w-full max-w-[1440px]">
         <h2
           id="chapter-heading"
           data-reveal
-          className="home-display max-w-[14ch] text-[clamp(3rem,10vw,10rem)]"
+          className="home-display text-black max-w-[14ch] text-[clamp(3rem,10vw,10rem)]"
         >
           A new chapter is taking shape
         </h2>
@@ -42,14 +42,14 @@ export function ChapterCta() {
         >
           <Link
             href="/collection"
-            className="home-btn gap-2 text-base focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            className="home-btn gap-2 text-base focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
           >
             Explore the collection
             <ArrowUpRight className="size-4" strokeWidth={2} />
           </Link>
-          <p className="max-w-[34ch] text-sm leading-relaxed text-white/75">
+          {/* <p className="max-w-[34ch] text-sm leading-relaxed text-black/75">
             {`Two chapters so far: ${COLLECTIONS.map((c) => c.name).join(" and ")}. Step inside every piece.`}
-          </p>
+          </p> */}
         </div>
       </div>
     </section>

@@ -1,0 +1,63 @@
+{
+  "id": "collection",
+  "label": "Collection",
+  "repeatable": true,
+  "status": true,
+  "json": {
+    "collection": {
+      "uid": {
+        "type": "UID",
+        "config": { "label": "Slug" }
+      },
+      "name": {
+        "type": "Text",
+        "config": { "label": "Name" }
+      },
+      "index": {
+        "type": "Text",
+        "config": { "label": "Index (01, 02...)" }
+      },
+      "tagline": {
+        "type": "Text",
+        "config": { "label": "Tagline" }
+      },
+      "description": {
+        "type": "Text",
+        "config": { "label": "Description" }
+      },
+      "cover": {
+        "type": "Image",
+        "config": { "label": "Cover" }
+      },
+      "hero_image": {
+        "type": "Image",
+        "config": { "label": "Hero image (optional)" }
+      },
+      "hero_video": {
+        "type": "Link",
+        "config": { "label": "Hero video URL (optional)", "select": "web" }
+      },
+      "looks": {
+        "type": "Group",
+        "config": {
+          "label": "Looks",
+          "fields": {
+            "id": { "type": "Text", "config": { "label": "ID (unique key)" } },
+            "name": { "type": "Text", "config": { "label": "Look name" } },
+            "images": {
+              "type": "Group",
+              "config": {
+                "label": "Images (first = thumbnail)",
+                "fields": {
+                  "image": { "type": "Image", "config": { "label": "Image" } }
+                }
+              }
+            },
+            "price_label": { "type": "Text", "config": { "label": "Price label" } },
+            "sold_out": { "type": "Boolean", "config": { "label": "Sold out", "default_value": false } }
+          }
+        }
+      }
+    }
+  }
+}

@@ -26,9 +26,9 @@ export default function Home() {
           {/* <FeaturedStory /> */}
           {/* <Manifesto /> */}
           {/* <CampaignStrip /> */}
-          <Lookbook />
+          {/* <Lookbook /> */}
           <ChapterCta />
-          <TrustBar />
+          {/* <TrustBar /> */}
           <Contact />
         </main>
         <Footer />

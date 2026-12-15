@@ -1,0 +1,9 @@
+{
+  "repositoryName": "sabelo",
+  "routes": [
+    {
+      "type": "blog_post",
+      "path": "/blog-post/:uid"
+    }
+  ]
+}

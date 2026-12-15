@@ -20,22 +20,22 @@ const FOOTER_COLUMNS = [
       { label: "Collection", href: "/collection" },
     ],
   },
-  {
-    title: "Policies",
-    links: [
-      { label: "General Terms of Trade", href: "#footer" },
-      { label: "Payment Policy", href: "#footer" },
-      { label: "Privacy Policy", href: "#footer" },
-      { label: "Return & Refund Policy", href: "#footer" },
-      { label: "Shipping Policy", href: "#footer" },
-    ],
-  },
+  // {
+  //   title: "Policies",
+  //   links: [
+  //     { label: "General Terms of Trade", href: "#footer" },
+  //     { label: "Payment Policy", href: "#footer" },
+  //     { label: "Privacy Policy", href: "#footer" },
+  //     { label: "Return & Refund Policy", href: "#footer" },
+  //     { label: "Shipping Policy", href: "#footer" },
+  //   ],
+  // },
   {
     title: "Contact",
     links: [
       {
-        label: "chudada.club2024@gmail.com",
-        href: "mailto:chudada.club2024@gmail.com",
+        label: "sabelozw.j@gmail.com",
+        href: "mailto:sabelozw.j@gmail.com",
       },
       { label: "+84 334 420 223", href: "tel:+84334420223" },
     ],
@@ -46,7 +46,7 @@ export function Footer() {
   return (
     <footer
       id="footer"
-      className="bg-[#0a0a0a] text-[#f5f5f5] border-t border-white/20"
+      className="bg-white text-[#0a0a0a] border-t border-black/20"
     >
       <div className="w-full px-[var(--gutter)] pt-16 pb-8 lg:pt-20">
         {/* Giant faint brand watermark */}
@@ -64,11 +64,11 @@ export function Footer() {
                 alt="Logo"
                 width={44}
                 height={44}
-                className="h-10 w-auto object-contain invert brightness-200"
+                className="h-10 w-auto object-contain "
               />
             </Link>
 
-            <p className="text-sm text-white/65 leading-relaxed whitespace-pre-line max-w-prose">
+            <p className="text-sm text-black/65 leading-relaxed whitespace-pre-line max-w-prose">
               {
                 "sabelo doesn't only create designs. We want to share meaning and breathe life into every detail, so each piece is not just worn on the body—it walks with you on your journey of growth.\n\nEvery design is a quiet message: supporting confidence, lending inner strength, so you can shine fully in life's most important moments."
               }
@@ -79,15 +79,15 @@ export function Footer() {
                 href="https://facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center min-h-11 py-1 text-sm text-white/65 hover:text-white transition-colors duration-300"
+                className="inline-flex items-center min-h-11 py-1 text-sm text-black/65 hover:text-black transition-colors duration-300"
               >
                 Facebook
               </a>
               <a
-                href="https://instagram.com"
+                href="https://instagram.com/sabelo.official/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center min-h-11 py-1 text-sm text-white/65 hover:text-white transition-colors duration-300"
+                className="inline-flex items-center min-h-11 py-1 text-sm text-black/65 hover:text-black transition-colors duration-300"
               >
                 Instagram
               </a>
@@ -96,7 +96,7 @@ export function Footer() {
 
           {FOOTER_COLUMNS.map((col) => (
             <div key={col.title}>
-              <h2 className="text-sm font-semibold mb-2 text-white">
+              <h2 className="text-sm font-semibold mb-2 text-black">
                 {col.title}
               </h2>
               <ul className="space-y-1">
@@ -104,7 +104,7 @@ export function Footer() {
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="inline-flex items-center min-h-9 text-sm text-white/65 hover:text-white transition-colors duration-300 [overflow-wrap:anywhere]"
+                      className="inline-flex items-center min-h-9 text-sm text-black/65 hover:text-black transition-colors duration-300 [overflow-wrap:anywhere]"
                     >
                       {link.label}
                     </Link>
@@ -116,9 +116,9 @@ export function Footer() {
         </div>
 
         {/* Legal & business registration block */}
-        <div className="border-t border-white/20 pt-6 mt-12 space-y-4 text-sm text-white/60">
+        {/* <div className="border-t border-black/20 pt-6 mt-12 space-y-4 text-sm text-black/60">
           <address className="not-italic leading-relaxed space-y-1">
-            <p className="font-semibold text-white">HỘ KINH DOANH CHU DADA</p>
+            <p className="font-semibold text-black">HỘ KINH DOANH CHU DADA</p>
             <p>
               Household business code: 024197007043 – first registered on
               14/07/2025 at UBND PHƯỜNG PHÚ NHUẬN – PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ
@@ -133,21 +133,21 @@ export function Footer() {
               Phone:{" "}
               <a
                 href="tel:+84334420223"
-                className="hover:text-white transition-colors duration-300"
+                className="hover:text-black transition-colors duration-300"
               >
                 +84 334 420 223
               </a>{" "}
               · Email:{" "}
               <a
-                href="mailto:chudada.club2024@gmail.com"
-                className="hover:text-white transition-colors duration-300"
+                href="mailto:sabelozw.j@gmail.com"
+                className="hover:text-black transition-colors duration-300"
               >
-                chudada.club2024@gmail.com
+                sabelozw.j@gmail.com
               </a>
             </p>
           </address>
           <p>© 2026 Sabelo. All rights reserved.</p>
-        </div>
+        </div> */}
       </div>
     </footer>
   );
