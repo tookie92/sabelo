@@ -154,7 +154,7 @@ export const COLLECTIONS: Collection[] = [
         id: "yuki-slash-1-club-set",
         name: "YUKI SLASH 1 CLUB SET",
         priceLabel: "$144.00",
-        images: [`/sabelo/184936B2-2C95-4D1E-85BC-517DF8EDB307.jpg`, `/sabelo/IMG_9661.jpg`],
+        images: [`/sabelo/184936B2-2C95-4D1E-85BC-517DF8EDB307.jpg`],
       },
             {
         id: "iris-belle",

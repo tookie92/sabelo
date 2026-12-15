@@ -56,15 +56,12 @@ export function AboutPage() {
           <p data-reveal className="text-center text-xs font-medium uppercase tracking-[0.06em] text-[#e0525c]">
             At its heart, Sabelo is guided by a simple philosophy:
           </p>
-          <h1 id="about-page-heading" data-reveal className="mt-6" aria-label="Make you unforgettable.">
-            <Image
-              src="/mistral.svg"
-              alt=""
-              width={622}
-              height={90}
-              sizes="(max-width: 768px) 90vw, 704px"
-              className="mx-auto h-auto w-[min(90vw,44rem)]"
-            />
+          <h1
+            id="about-page-heading"
+            data-reveal
+            className="mx-auto mt-6 w-[min(90vw,44rem)] text-center font-tangerine text-xl font-bold leading-[1.05] sm:text-6xl lg:text-8xl"
+          >
+            In this lifetime and the next
           </h1>
 
           <div data-reveal className="mx-auto mt-8 max-w-[65ch] space-y-6 text-center text-base leading-relaxed text-black/70 sm:text-lg">
