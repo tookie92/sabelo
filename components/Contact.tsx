@@ -1,4 +1,6 @@
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
 
 const ADDRESS_LINES = [
   "159/22 Hoàng Văn Thụ",
@@ -138,9 +140,25 @@ export function Contact() {
               </p>
             </div>
           </div>
-          <NewsletterForm />
+          <div className=" flex justify-center">
+
+            <Link
+              target="_blank"
+              href="https://www.instagram.com/sabelo.official/"
+              className="home-btn gap-2 text-base focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+            >
+              <InstagramIcon className="size-4" strokeWidth={2} />
+              Discover now
+            </Link>
+          </div>
+          {/* <NewsletterForm /> */}
         </div>
       </div>
     </section>
   );
 }
+export const InstagramIcon = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" {...props}>
+    <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8A4 4 0 0 1 16 11.37m1.5-4.87h.01"/></g>
+  </svg>
+);

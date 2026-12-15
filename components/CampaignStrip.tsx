@@ -7,9 +7,9 @@ const ROW_A_IMAGES = [
   "/sabelo/DSC04807.JPG",
   "/sabelo/DSC05014.JPG", 
   "/sabelo/_CZY8049.jpeg",
+  "/sabelo/_CZY8161.jpeg",
   "/sabelo/_CZY8157.jpeg",
   "/sabelo/_CZY8161.jpeg",
-  "/sabelo/DSC04807.JPG",
   "/sabelo/DSC05014.JPG", 
 ];
 
