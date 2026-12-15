@@ -21,7 +21,7 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="border-t border-black/15 bg-white pt-16 pb-20 text-black sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
+      className="scroll-mt-[var(--header-h)] border-t border-black/15 bg-white pt-16 pb-20 text-black sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
     >
       <div className="mx-auto max-w-[1440px] px-[var(--gutter)]">
         <h2
@@ -89,14 +89,23 @@ export function Contact() {
             <h3 className={labelClass}>Follow</h3>
             <ul className="text-[15px]">
               <li>
-                <a
+                <p className="text-[15px] leading-relaxed text-black/80">
+              Instagram:
+              <span className="block text-black/55">
+                 <a
                   href="https://instagram.com/sabelo.official/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={linkClass}
+                  className=" hover:font-bold"
                 >
-                  Instagram
+                  sabelo.official
                 </a>
+              </span>
+              <span className="block text-black/55">
+                {/* Reg. no. 024197007043 */}
+              </span>
+            </p>
+               
               </li>
               {/* <li>
                 <a
@@ -119,9 +128,15 @@ export function Contact() {
         >
           <div>
             <h3 className={labelClass}>Newsletter</h3>
-            <p className="max-w-[16ch] text-3xl font-semibold leading-[1.05] tracking-[-0.03em] sm:text-5xl">
-              Stay in the loop.
-            </p>
+            <div className=" flex flex-col gap-2">
+
+              <p className="max-w-[16ch] text-3xl font-semibold leading-[1.05] tracking-[-0.03em] sm:text-5xl">
+                Join our world
+              </p>
+              <p className="w-full  leading-[1.05] tracking-[-0.03em] sm:text-xl">
+                Be the first to know when we launch!
+              </p>
+            </div>
           </div>
           <NewsletterForm />
         </div>

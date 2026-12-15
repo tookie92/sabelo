@@ -37,7 +37,7 @@ const FOOTER_COLUMNS = [
         label: "sabelozw.j@gmail.com",
         href: "mailto:sabelozw.j@gmail.com",
       },
-      { label: "+84 334 420 223", href: "tel:+84334420223" },
+      // { label: "+84 334 420 223", href: "tel:+84334420223" },
     ],
   },
 ];
@@ -70,19 +70,19 @@ export function Footer() {
 
             <p className="text-sm text-black/65 leading-relaxed whitespace-pre-line max-w-prose">
               {
-                "sabelo doesn't only create designs. We want to share meaning and breathe life into every detail, so each piece is not just worn on the body—it walks with you on your journey of growth.\n\nEvery design is a quiet message: supporting confidence, lending inner strength, so you can shine fully in life's most important moments."
+                "Sabelo is an independent Zimbabwean slow fashion brand rooted in culture, identity and a contemporary approach to design. \n\nEach piece is an exploration of form, texture and meaning, shaped by a desire to create thoughtfully, wear intentionally and preserve the stories held within the things we make."
               }
             </p>
 
             <div className="flex gap-6">
-              <a
+              {/* <a
                 href="https://facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center min-h-11 py-1 text-sm text-black/65 hover:text-black transition-colors duration-300"
               >
                 Facebook
-              </a>
+              </a> */}
               <a
                 href="https://instagram.com/sabelo.official/"
                 target="_blank"
@@ -116,28 +116,28 @@ export function Footer() {
         </div>
 
         {/* Legal & business registration block */}
-        {/* <div className="border-t border-black/20 pt-6 mt-12 space-y-4 text-sm text-black/60">
+        <div className="border-t border-black/20 pt-6 mt-12 space-y-4 text-sm text-black/60">
           <address className="not-italic leading-relaxed space-y-1">
-            <p className="font-semibold text-black">HỘ KINH DOANH CHU DADA</p>
+            {/* <p className="font-semibold text-black">HỘ KINH DOANH CHU DADA</p>
             <p>
               Household business code: 024197007043 – first registered on
               14/07/2025 at UBND PHƯỜNG PHÚ NHUẬN – PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ
               THỊ
-            </p>
-            <p>Business owner: CHU HUYỀN DIỆU</p>
-            <p>
+            </p> */}
+            <p>Business owner: Jana Sabelo Mhlaba</p>
+            {/* <p>
               Address: 159/22 Hoàng Văn Thụ, Phường Phú Nhuận, Thành phố Hồ Chí
               Minh, Việt Nam
-            </p>
+            </p> */}
             <p>
-              Phone:{" "}
-              <a
+              {/* Phone:{" "} */}
+              {/* <a
                 href="tel:+84334420223"
                 className="hover:text-black transition-colors duration-300"
               >
                 +84 334 420 223
-              </a>{" "}
-              · Email:{" "}
+              </a>{" "} */}
+              Email:{" "}
               <a
                 href="mailto:sabelozw.j@gmail.com"
                 className="hover:text-black transition-colors duration-300"
@@ -147,7 +147,7 @@ export function Footer() {
             </p>
           </address>
           <p>© 2026 Sabelo. All rights reserved.</p>
-        </div> */}
+        </div>
       </div>
     </footer>
   );

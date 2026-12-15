@@ -22,7 +22,7 @@ export default function CollectionPage() {
       <CampaignStrip />
       <div className="w-full flex justify-center mt-5 p-5 mx-auto max-w-4xl">
         <p className="text-lg lg:text-xl">
-          THICK SKIN explores the tension between vulnerability and resilience, celebrating the courage to feel deeply, endure and keep becoming. Through contemporary interpretations of traditional beadwork, the collection embraces slower processes of making.
+          THICK SKIN explores the tension between vulnerability and resilience, celebrating the courage to feel deeply, endure and keep becoming. Through contemporary interpretations of traditional beadwork, the collection embraces slower processes of making. COMING SOON
         </p>
       </div>
       <Archive />

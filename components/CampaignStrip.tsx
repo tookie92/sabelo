@@ -16,12 +16,12 @@ const ROW_A_IMAGES = [
 const ROW_B_IMAGES = [
   "/sabelo/herodeux.jpeg",
   "/sabelo/_CZY7971copy.jpeg",
-  "/sabelo/_CZY8123.jpeg",
-  "/sabelo/_CZY8204.jpeg",
   "/sabelo/_CZY8208.jpeg",
+  "/sabelo/_CZY8204.jpeg",
+  "/sabelo/_CZY7971.jpeg",
   "/sabelo/herodeux.jpeg",
   "/sabelo/_CZY7971copy.jpeg",
-  "/sabelo/_CZY8123.jpeg",
+  "/sabelo/_CZY7971.jpeg",
   "/sabelo/_CZY8204.jpeg",
   "/sabelo/_CZY8208.jpeg",
  

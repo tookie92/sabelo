@@ -38,7 +38,6 @@ export function Navbar() {
   const [searchOpen, setSearchOpen] = React.useState(false);
   const [searchQuery, setSearchQuery] = React.useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
-  const [language, setLanguage] = React.useState<"EN" | "VI">("EN");
   const searchInputRef = React.useRef<HTMLInputElement>(null);
 
   const {
@@ -153,6 +152,20 @@ export function Navbar() {
                 </div>
               </span>
             </span>
+
+            <Link
+              href="/about"
+              className="nav-link text-sm transition-colors duration-300 text-black/80 hover:text-black"
+            >
+              About
+            </Link>
+
+            <Link
+              href="/#contact"
+              className="nav-link text-sm transition-colors duration-300 text-black/80 hover:text-black"
+            >
+              Contact
+            </Link>
           </nav>
 
           {/* Right Action Icons */}
@@ -353,32 +366,6 @@ export function Navbar() {
               >
                 <SheetHeader className="flex-row items-center justify-between border-b border-black/15 px-6 h-[var(--header-h)]">
                   <SheetTitle className="sr-only">Navigation menu</SheetTitle>
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => setLanguage("EN")}
-                      aria-current={language === "EN" ? "true" : undefined}
-                      className={`min-w-10 min-h-10 text-xs tracking-widest uppercase ${
-                        language === "EN"
-                          ? "text-black underline underline-offset-4 font-medium"
-                          : "text-black/60 hover:text-black"
-                      }`}
-                    >
-                      EN
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setLanguage("VI")}
-                      aria-current={language === "VI" ? "true" : undefined}
-                      className={`min-w-10 min-h-10 text-xs tracking-widest uppercase ${
-                        language === "VI"
-                          ? "text-black underline underline-offset-4 font-medium"
-                          : "text-black/60 hover:text-black"
-                      }`}
-                    >
-                      VI
-                    </button>
-                  </div>
                 </SheetHeader>
 
                 {/* Mobile Links */}
@@ -410,6 +397,20 @@ export function Navbar() {
                       {collection.name}
                     </Link>
                   ))}
+                  <Link
+                    href="/about"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex min-h-12 items-center px-6 text-base text-black hover:bg-black/10"
+                  >
+                    About
+                  </Link>
+                  <Link
+                    href="/#contact"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex min-h-12 items-center px-6 text-base text-black hover:bg-black/10"
+                  >
+                    Contact
+                  </Link>
                 </div>
               </SheetContent>
             </Sheet>

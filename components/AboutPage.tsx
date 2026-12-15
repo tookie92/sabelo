@@ -1,14 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 /* Banner shown where the reference site uses a video thumbnail. */
 const BANNER_IMAGE = "/sabelo/Heroone.jpeg";
 
 const GALLERY_IMAGES = [
-  { src: "/sabelo/herodeux.jpeg", alt: "Sabelo editorial look" },
-  { src: "/sabelo/_CZY7971.jpeg", alt: "Sabelo campaign look" },
-  { src: "/sabelo/_CZY8049.jpeg", alt: "Sabelo backstage fitting" },
+  // { src: "/sabelo/herodeux.jpeg", alt: "Sabelo editorial look" },
+  { src: "/sabelo/_CZY8123.jpeg", alt: "Sabelo campaign look" },
+  { src: "/sabelo/IMG_9661.jpg", alt: "Sabelo backstage fitting" },
 ];
 
 const MISSION = [
@@ -54,7 +54,7 @@ export function AboutPage() {
         {/* Intro */}
         <section aria-labelledby="about-page-heading" className="py-20 sm:py-24 lg:py-28">
           <p data-reveal className="text-center text-xs font-medium uppercase tracking-[0.06em] text-[#e0525c]">
-            About us
+            At its heart, Sabelo is guided by a simple philosophy:
           </p>
           <h1 id="about-page-heading" data-reveal className="mt-6" aria-label="Make you unforgettable.">
             <Image
@@ -69,26 +69,21 @@ export function AboutPage() {
 
           <div data-reveal className="mx-auto mt-8 max-w-[65ch] space-y-6 text-center text-base leading-relaxed text-black/70 sm:text-lg">
             <p>
-              Sabelo is a fashion and costume house born from a love of stage,
-              storytelling and strong silhouettes. Founded in Harare, Zimbabwe, it
-              designs clothing that lets each person step into their own moment —
-              present, confident, remembered.
+             The philosophy lies in the life of a garment. We believe that clothing should be made to outlive its first owner; to be cherished, passed down, gifted and given new meaning through the people who wear it. Rather than contributing to a culture of disposability, we aspire to create pieces that carry stories across lifetimes.
             </p>
             <p>
-              For us, fashion is not just fabric. It is identity, expression and
-              presence. Every piece is designed to say something about who you are
-              and what you stand for.
+              Through slow-fashion processes such as hand-beading, we create garments that celebrate culturalinfluence, intentional design and longevity.
             </p>
           </div>
         </section>
 
         {/* Gallery */}
         <section aria-label="Sabelo gallery" className="pb-24 lg:pb-28">
-          <div data-stagger className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <div data-stagger className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {GALLERY_IMAGES.map((image) => (
               <figure
                 key={image.src}
-                className="group relative aspect-[3/4] overflow-hidden bg-[#f5f5f5]"
+                className="group relative aspect-[3/4] rounded-4xl overflow-hidden bg-[#f5f5f5]"
               >
                 <Image
                   src={image.src}
@@ -107,7 +102,7 @@ export function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-y-8">
             <div className="md:col-span-4">
               <p className="text-xs font-medium uppercase tracking-[0.06em] text-[#e0525c]">
-                Our vision
+                SABELO
               </p>
             </div>
             <div className="md:col-span-8">
@@ -116,28 +111,26 @@ export function AboutPage() {
                 data-reveal
                 className="text-3xl font-semibold tracking-[-0.03em] leading-[1.08] text-black sm:text-4xl lg:text-5xl max-w-[26ch]"
               >
-                To become the house people remember.
+                Our Next Chapter
               </h2>
               <div data-reveal className="mt-8 space-y-6 text-base leading-relaxed text-black/70 sm:text-lg max-w-[62ch]">
                 <p>
-                  We aim to become a reference for fashion that empowers people to
-                  feel like the main character in their own story. We believe
-                  culture, creativity and confidence belong together — and every
-                  sabelo garment carries that belief.
+                From J-Sabelo to Sabelo. A new name, a continuing story. Planned for 2027, the relaunch marks the beginning of a new era for Sabelo: one that remains connected to its origins while looking towards the future.
                 </p>
-                <p>
-                  We also strive to lift stage and costume-inspired fashion beyond
-                  the niche. To us, it deserves the same respect as any other art
-                  form. We do not just make clothes, we make an expression — one
-                  made to be remembered.
-                </p>
+                    <Link
+                    href="/collection"
+                    className="home-btn gap-2 text-base focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+                  >
+                    Explore the collection
+                    <ArrowUpRight className="size-4" strokeWidth={2} />
+                  </Link>
               </div>
             </div>
           </div>
         </section>
 
         {/* Mission */}
-        <section aria-labelledby="mission-heading" className="border-t border-black/15 py-20 sm:py-24 lg:py-28">
+        {/* <section aria-labelledby="mission-heading" className="border-t border-black/15 py-20 sm:py-24 lg:py-28">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-y-8">
             <div className="md:col-span-4">
               <p className="text-xs font-medium uppercase tracking-[0.06em] text-[#e0525c]">
@@ -182,7 +175,7 @@ export function AboutPage() {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
       </div>
     </>
   );

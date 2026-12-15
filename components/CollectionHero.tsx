@@ -94,7 +94,7 @@ export function CollectionHero({
             )}
           </div>
         <div className="flex shrink-0 items-center gap-5 text-sm text-black/90">
-            {meta && <span className="tabular-nums">{meta}</span>}
+            {/* {meta && <span className="tabular-nums">{meta}</span>} */}
             {scrollTo && (
               <a
                 href={`#${scrollTo}`}

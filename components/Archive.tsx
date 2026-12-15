@@ -20,10 +20,10 @@ export function Archive() {
         >
           The Archive
         </h2>
-        <p className="md:col-span-4 max-w-[38ch] text-sm leading-relaxed text-black/70 md:justify-self-end">
+        {/* <p className="md:col-span-4 max-w-[38ch] text-sm leading-relaxed text-black/70 md:justify-self-end">
           Two chapters, two moods. Pick a door and walk through every piece,
           from the first sketch to the final fitting.
-        </p>
+        </p> */}
       </div>
 
       <div

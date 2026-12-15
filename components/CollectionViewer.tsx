@@ -67,23 +67,23 @@ export function CollectionViewer({ collection }: { collection: Collection }) {
 
           {/* Top bar */}
           <div className="absolute inset-x-3 top-3 flex items-start justify-between gap-3 sm:inset-x-5 sm:top-5">
-            <p className="inline-flex min-h-11 items-center rounded-full bg-white/70 px-4 text-sm text-black backdrop-blur-sm">
+            {/* <p className="inline-flex min-h-11 items-center rounded-full bg-white/70 px-4 text-sm text-black backdrop-blur-sm">
               {collection.name} ({collection.index})
-            </p>
-            <p
+            </p> */}
+            {/* <p
               aria-hidden="true"
               className="flex min-h-11 items-center rounded-full bg-white/70 px-4 text-sm tabular-nums text-black backdrop-blur-sm"
             >
               {pad(active + 1)} / {pad(count)}
-            </p>
+            </p> */}
           </div>
 
           {/* Caption + action */}
           <div className="absolute inset-x-3 bottom-3 flex flex-wrap items-end justify-between gap-x-4 gap-y-3 sm:inset-x-5 sm:bottom-5">
             <div className="min-w-0">
-              <p className="text-xs font-medium uppercase tracking-[0.06em] text-black/75">
+              {/* <p className="text-xs font-medium uppercase tracking-[0.06em] text-black/75">
                 Look {pad(active + 1)} of {pad(count)}
-              </p>
+              </p> */}
 
               {look.images.length > 1 && (
                 <div
@@ -118,10 +118,10 @@ export function CollectionViewer({ collection }: { collection: Collection }) {
                   look.images.length > 1 ? "" : "mt-2"
                 }`}
               >
-                <span className="text-xl font-semibold uppercase leading-tight tracking-tight text-black sm:text-3xl">
+                {/* <span className="text-xl font-semibold uppercase leading-tight tracking-tight text-black sm:text-3xl">
                   {look.name}
-                </span>
-                {status && (
+                </span> */}
+                {/* {status && (
                   <span
                     className={`text-sm tabular-nums ${
                       look.soldOut ? "text-[#ff8a92]" : "text-black/75"
@@ -129,7 +129,7 @@ export function CollectionViewer({ collection }: { collection: Collection }) {
                   >
                     {status}
                   </span>
-                )}
+                )} */}
               </p>
             </div>
           </div>
@@ -181,21 +181,21 @@ export function CollectionViewer({ collection }: { collection: Collection }) {
                   </span>
                 )}
 
-                {item.soldOut && (
+                {/* {item.soldOut && (
                   <span
                     aria-hidden="true"
                     className="absolute bottom-1.5 left-1.5 rounded-full bg-white/85 px-2 py-0.5 text-xs font-medium text-black"
                   >
                     Sold out
                   </span>
-                )}
+                )} */}
 
-                {/* Hover title */}
+                {/* Hover title
                 <span className="pointer-events-none absolute inset-0 flex items-end justify-start bg-gradient-to-t from-[#0a0a0a]/80 via-transparent to-transparent p-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100 motion-reduce:transition-none">
                   <span className="text-sm font-semibold uppercase tracking-[0.04em] text-white">
                     {item.name}
                   </span>
-                </span>
+                </span> */}
 
                 {isActive && (
                   <span
