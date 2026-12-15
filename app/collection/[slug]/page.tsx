@@ -3,7 +3,23 @@ import { notFound } from "next/navigation";
 import { PageShell } from "@/components/PageShell";
 import { CollectionDetail } from "@/components/CollectionDetail";
 import { getCollections, getCollection } from "@/lib/collections";
-import { Suspense } from "react";
+
+export async function generateStaticParams() {
+  const collections = await getCollections();
+  return collections.map((collection) => ({ slug: collection.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: PageProps<"/collection/[slug]">): Promise<Metadata> {
+  const { slug } = await params;
+  const collection = await getCollection(slug);
+  if (!collection) return {};
+  return {
+    title: `${collection.name} | Sabelo`,
+    description: collection.tagline,
+  };
+}
 
 export default async function CollectionSlugPage({
   params,
@@ -13,10 +29,8 @@ export default async function CollectionSlugPage({
   if (!collection) notFound();
 
   return (
-    <Suspense fallback={<div>Loading...</div>}>
-      <PageShell>
-        <CollectionDetail collection={collection} />
-      </PageShell>
-    </Suspense>
+    <PageShell>
+      <CollectionDetail collection={collection} />
+    </PageShell>
   );
 }
